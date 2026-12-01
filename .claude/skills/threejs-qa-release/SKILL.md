@@ -9,7 +9,7 @@ description: "Verify and release Three.js browser games: playtest QA, automated 
 
 Prove the game works the way a player will meet it, then prepare a shippable build with its known risks.
 
-Resolve `<this-skill-dir>` and local references from the actual loaded skill file; resolve sibling skills beside it before using runner-discovered alternatives. Serve the repo with a static server (e.g. `python3 -m http.server`). The inspector script needs the `playwright` package resolvable from the script or the current directory; this repo has no package.json, and in a 2026-12-01 cloud session the global Playwright was NOT found by it, so the script is untested here. If it fails, do the same checks (non-blank canvas, console errors, mobile viewport) with a short Playwright script of your own.
+Resolve `<this-skill-dir>` and local references from the actual loaded skill file; resolve sibling skills beside it before using runner-discovered alternatives. In this repo: `npm install` once, then `npm run serve` in the background and `npm run inspect:canvas` (add `-- --mobile` for the phone viewport). Tested 2026-12-01: desktop and mobile PASS. FPS from cloud containers is software-rendered and not valid performance evidence.
 
 ## References
 

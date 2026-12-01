@@ -1,0 +1,13 @@
+{
+  "name": "raktar-3d",
+  "private": true,
+  "description": "Csak a teszteléshez kell (Playwright + canvas-inspektor). A játék build nélkül, statikusan fut.",
+  "scripts": {
+    "serve": "python3 -m http.server 5188",
+    "inspect:canvas": "node .claude/skills/threejs-qa-release/scripts/inspect-threejs-canvas.mjs --url http://127.0.0.1:5188"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "pngjs": "^7.0.0"
+  }
+}
