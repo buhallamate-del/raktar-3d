@@ -9,7 +9,7 @@ description: "Verify and release Three.js browser games: playtest QA, automated 
 
 Prove the game works the way a player will meet it, then prepare a shippable build with its known risks.
 
-Resolve `<this-skill-dir>` and local references from the actual loaded skill file; resolve sibling skills beside it before using runner-discovered alternatives. Run the inspector with a Playwright install available (in Claude Code cloud sessions `require('playwright')` works globally); serve the repo with a static server, e.g. `python3 -m http.server`.
+Resolve `<this-skill-dir>` and local references from the actual loaded skill file; resolve sibling skills beside it before using runner-discovered alternatives. Serve the repo with a static server (e.g. `python3 -m http.server`). The inspector script needs the `playwright` package resolvable from the script or the current directory; this repo has no package.json, and in a 2026-12-01 cloud session the global Playwright was NOT found by it, so the script is untested here. If it fails, do the same checks (non-blank canvas, console errors, mobile viewport) with a short Playwright script of your own.
 
 ## References
 
